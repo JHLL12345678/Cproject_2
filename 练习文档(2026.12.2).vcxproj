@@ -141,7 +141,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="散列表练习1.c" />
     <ClCompile Include="练习.c" />
+    <ClCompile Include="[洛谷]-资料分发.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="[洛谷]-P2097并查集" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

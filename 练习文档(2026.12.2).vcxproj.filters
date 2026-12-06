@@ -18,5 +18,14 @@
     <ClCompile Include="练习.c">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="散列表练习1.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[洛谷]-资料分发.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="[洛谷]-P2097并查集" />
   </ItemGroup>
 </Project>
