@@ -141,6 +141,8 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="[牛客]-小红的构造排列.c" />
+    <ClCompile Include="[牛客]-小红的部分相同字符串.c" />
     <ClCompile Include="散列表练习1.c" />
     <ClCompile Include="练习.c" />
     <ClCompile Include="[洛谷]-资料分发.c" />
