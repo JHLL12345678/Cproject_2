@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="练习.c">
+    <ClCompile Include="练习.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="散列表练习1.c">
@@ -31,6 +31,12 @@
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="[牛客]-小红的回文串构造.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[每日一练]-小笨的数组计数.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[BFS]-有间隔门的BFS.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
