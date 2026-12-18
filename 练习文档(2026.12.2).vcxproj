@@ -142,14 +142,17 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="[BFS]-有间隔门的BFS.cpp" />
+    <ClCompile Include="[图论]-牛客周赛174-小红的基环树.cpp" />
     <ClCompile Include="[每日一练]-小笨的数组计数.cpp" />
     <ClCompile Include="[牛客]-小红的回文串构造.c" />
     <ClCompile Include="[牛客]-小红的构造排列.c" />
     <ClCompile Include="[牛客]-小红的部分相同字符串.c" />
     <ClCompile Include="[牛客每日一练]-小苯的等比数列.cpp" />
+    <ClCompile Include="[牛客每日一练]-滑板上楼梯.cpp" />
     <ClCompile Include="散列表练习1.c" />
     <ClCompile Include="[牛客每日一练]-四面楚歌.cpp" />
     <ClCompile Include="[洛谷]-资料分发.c" />
+    <ClCompile Include="[图论]-牛客小白月赛141-竹林的移枝裁叶.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="[洛谷]-P2097并查集" />

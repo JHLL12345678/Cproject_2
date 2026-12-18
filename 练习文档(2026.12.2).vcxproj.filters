@@ -42,6 +42,15 @@
     <ClCompile Include="[牛客每日一练]-小苯的等比数列.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[牛客每日一练]-滑板上楼梯.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[图论]-牛客周赛174-小红的基环树.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="[图论]-牛客小白月赛141-竹林的移枝裁叶.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="[洛谷]-P2097并查集" />
