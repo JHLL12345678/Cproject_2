@@ -51,6 +51,12 @@
     <ClCompile Include="[图论]-牛客小白月赛141-竹林的移枝裁叶.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[牛客每日一练]-公平对局.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="空白练习.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="[洛谷]-P2097并查集" />
