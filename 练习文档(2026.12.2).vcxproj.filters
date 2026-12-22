@@ -54,7 +54,7 @@
     <ClCompile Include="[牛客每日一练]-公平对局.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
-    <ClCompile Include="空白练习.cpp">
+    <ClCompile Include="[牛客每日一练]-图论-鞋带难题.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>

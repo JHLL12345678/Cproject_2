@@ -154,7 +154,7 @@
     <ClCompile Include="[牛客每日一练]-四面楚歌.cpp" />
     <ClCompile Include="[洛谷]-资料分发.c" />
     <ClCompile Include="[图论]-牛客小白月赛141-竹林的移枝裁叶.cpp" />
-    <ClCompile Include="空白练习.cpp" />
+    <ClCompile Include="[牛客每日一练]-图论-鞋带难题.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="[洛谷]-P2097并查集" />
