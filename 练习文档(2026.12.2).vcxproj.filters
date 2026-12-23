@@ -57,6 +57,9 @@
     <ClCompile Include="[牛客每日一练]-图论-鞋带难题.cpp">
       <Filter>源文件</Filter>
     </ClCompile>
+    <ClCompile Include="[牛客每日一练]-图论-走一个大整数迷宫.cpp">
+      <Filter>源文件</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="[洛谷]-P2097并查集" />
